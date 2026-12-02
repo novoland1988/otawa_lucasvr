@@ -245,7 +245,7 @@ protected:
 				int t = stat->total();
 
 				// non-summable stat
-				cerr << stat->name() << ": ";
+				cerr << stat->name() << " :: ";
 				if(t)
 					cerr << "total=" << t << ", ";
 				cerr << " avg=" << float(s.sum()) / s.count()
